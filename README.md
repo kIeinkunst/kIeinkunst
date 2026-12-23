@@ -37,7 +37,9 @@ heㅤ <img src="https://media.discordapp.net/attachments/1416913320925073528/158
 </p>
 
 
-
+<p align="center"> 
+<img src="https://media.discordapp.net/attachments/1416913320925073528/1585398499942473798/tumblr_46f509407bc8acf41eaa2b59962fe378_4765c901_2048.png?ex=6b2d84e9&is=6b2c3369&hm=039f37da8581835471e462e9a0409359d31101c1916f6d94672c7a2ed48d7543&format=webp&quality=lossless" width="900" height="90" />
+</p>
 
 
 <details>
@@ -95,6 +97,4 @@ heㅤ <img src="https://media.discordapp.net/attachments/1416913320925073528/158
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=eusl7i2ea6s0ynynxwg0cdzdm&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 
-<p align="center"> 
-<img src="https://media.discordapp.net/attachments/1416913320925073528/1585398499942473798/tumblr_46f509407bc8acf41eaa2b59962fe378_4765c901_2048.png?ex=6b2d84e9&is=6b2c3369&hm=039f37da8581835471e462e9a0409359d31101c1916f6d94672c7a2ed48d7543&format=webp&quality=lossless" width="900" height="90" />
-</p>
+
