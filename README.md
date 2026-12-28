@@ -22,7 +22,7 @@
 ㅤ
 ㅤ
 <p align="center"> 
-<img src="https://media.discordapp.net/attachments/1416913320925073528/1585400381637132288/tumblr_0d9df80cfeb48d68b9d0b04537e73de3_6ae481f0_540.png?ex=6b2d86aa&is=6b2c352a&hm=d616b187ded800409d4b54f385ba10fb2c3499a4a8fcc8c298e7439805853f11&format=webp&quality=lossless" width="50" height="50" />ㅤㅤ 𝘭𝘢𝘶𝘵𝘢𝘳𝘰 ｡ 
+<img src="https://media.discordapp.net/attachments/1416913320925073528/1585400381637132288/tumblr_0d9df80cfeb48d68b9d0b04537e73de3_6ae481f0_540.png?ex=6b2d86aa&is=6b2c352a&hm=d616b187ded800409d4b54f385ba10fb2c3499a4a8fcc8c298e7439805853f11&format=webp&quality=lossless" width="50" height="50" />ㅤㅤ 𝘭𝘢𝘶 ｡ 
 </p>
 <p align="center"> 
 heㅤ <img src="https://media.discordapp.net/attachments/1416913320925073528/1585397946323570859/tumblr_e4259625c384c4461428838b12d870a1_af5be6bb_1280.png?ex=6b2d8465&is=6b2c32e5&hm=cfb5520a62bc50e3352312c4d0ab56ebceab66d8b2641076f86ad5955e085c32&format=webp&quality=lossless" width="20" height="20" />ㅤ19ᵧₒ 
